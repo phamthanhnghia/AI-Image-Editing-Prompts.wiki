@@ -70,7 +70,7 @@
   },
   "background": {
     "type": "solid",
-    "color": "navy blue ([#0f2a4a](https://www.facebook.com/hashtag/0f2a4a?__eep__=6&__cft__[0]=AZXezI3uNGf_1tOwEhGcrZMJ3oFOaGGM5td0AkW_M_luqAyCcKjMLGugmp5rySL7U8jn88PP-UHhs-fB3DcjoVBf2sQtRy6ZRwi0xN5mWzs8RP5nFE6oO1jjK_tJ-UrLSEazmIa7DDWS0r5HgObADUr5xraK_aDagyLRXuGC1Xh96kWeD8PHQqN9zwgjTEK5q1dLRJeW120rzM_ICOlKlNeWlpTLCseop528vJgtcexraA&__tn__=*NK-y-R))",
+    "color": "navy blue ([#0f2a4a])",
     "environment": "clean professional photo studio",
     "gradient": "very subtle center vignette",
     "separation": "gentle rim lift if needed"
