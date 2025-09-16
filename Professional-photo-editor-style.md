@@ -1,7 +1,7 @@
 ## Images
 | Before   | After |
 | ------------- |:-------------:|
-| <img src="https://github.com/user-attachments/assets/31b4eb2e-e671-4bc3-9aa8-f4f1ea7cd064" alt="This is an alt text." height="500">| !<img src="https://github.com/user-attachments/assets/91ea0889-9f55-4990-897d-2447dff78460" alt="This is an alt text." height="500">|
+| <img src="https://github.com/user-attachments/assets/31b4eb2e-e671-4bc3-9aa8-f4f1ea7cd064" alt="This is an alt text." height="500">| <img src="https://github.com/user-attachments/assets/91ea0889-9f55-4990-897d-2447dff78460" alt="This is an alt text." height="500">|
 
 
 
